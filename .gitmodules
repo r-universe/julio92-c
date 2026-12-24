@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/julio92-c/julio92-c.r-universe.dev
 	branch = HEAD
+[submodule "contamscope"]
+	path = contamscope
+	url = https://github.com/Julio92-C/contamscope
